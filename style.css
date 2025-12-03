@@ -1,0 +1,101 @@
+
+body {
+    background-color: #FED3DD
+}
+
+body h1 {
+font-size: 90px;
+margin-top: 20px;
+font-weight: 400;
+}
+
+ul {
+    display: flex;
+flex-direction: row;
+justify-content: space-between;
+list-style: none;
+margin: 0;
+padding: 0;
+
+
+}
+
+.foto {
+    width: 20%;
+    position: absolute;
+    right: 90px;
+    bottom: 45px;
+    margin-right: 12cm;
+    
+
+
+}
+
+.about{
+    background-color: #A39FE1;
+    padding: 20px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 75px;
+
+}
+
+.werkervaring{
+    background-color: #A39FE1;
+    padding: 20px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 75px auto;
+    
+}
+
+nav{
+    background-color:#A39FE1 ;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.studie{
+     background-color: #A39FE1;
+    padding: 20px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 50px  ;
+}
+
+.sport{
+     background-color: #A39FE1;
+    padding: 20px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 75px auto  ;
+}
+
+.foto2{
+    width: 10%;
+    position: absolute;
+    right: 40px;
+    bottom: 20px;
+    margin-right: 12cm;
+}
+
+.contact{
+     background-color: #A39FE1;
+    padding: 20px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 75px auto;
+}
+
+.projecten{
+    background-color: #A39FE1;
+    padding: 20px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: 50px  ; 
+}
+
+
+
+
+
