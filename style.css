@@ -1,6 +1,9 @@
 
 body {
     background-color: #FED3DD
+    color: black;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
 }
 
 body h1 {
@@ -10,7 +13,7 @@ font-weight: 400;
 }
 
 ul {
-    display: flex;
+display: flex;
 flex-direction: row;
 justify-content: space-between;
 list-style: none;
@@ -21,16 +24,17 @@ padding: 0;
 }
 
 .foto {
-    width: 20%;
-    position: absolute;
-    right: 90px;
-    bottom: 45px;
-    margin-right: 12cm;
-    
-
-
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	justify-content: center;
+	align-items: center;
+	align-content: stretch;
 }
-
+.examenfoto{
+    width: auto;
+    height: 50vh;
+}
 .about{
     background-color: #A39FE1;
     padding: 20px;
@@ -94,6 +98,81 @@ nav{
     width: fit-content;
     margin: 50px  ; 
 }
+
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #333;
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  display: none;
+}
+
+.cookie-banner button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+#darkmodebtn{
+    background: #121212;
+    color: white;
+}
+
+#cookie-banner{
+     position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #222;
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  z-index: 1000;
+}
+
+#cookie-banner button{
+    background: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+#cookie-banner button:hover{
+    background: #43a047;
+}
+
+body {
+  background-color: white;
+  color: black;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+#dark-mode-toggle {
+  padding: 8px 14px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background: #333;
+  color: white;
+}
+
+
 
 
 
